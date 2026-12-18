@@ -1,0 +1,75 @@
+{
+  "decision": {
+    "validation_baseline_macro_f1": 0.4668335509432263,
+    "validation_candidate_macro_f1": 0.5123305756672896,
+    "advance_threshold": 0.01,
+    "advance": true,
+    "selected_family": "ordinal_logit"
+  },
+  "selected_models": {
+    "multinomial_logreg": {
+      "params": {
+        "C": 0.003,
+        "class_weight": "balanced"
+      },
+      "cv": {
+        "family": "multinomial_logreg",
+        "C": 0.003,
+        "class_weight": "balanced",
+        "cv_macro_f1": 0.5217502325211775,
+        "cv_balanced_accuracy": 0.5576194484614279,
+        "cv_log_loss": 0.7877630591392517
+      },
+      "temperature": 0.9565309790131138
+    },
+    "ordinal_logit": {
+      "params": {
+        "C": 0.01
+      },
+      "cv": {
+        "family": "ordinal_logit",
+        "C": 0.01,
+        "cv_macro_f1": 0.5217797476984054,
+        "cv_balanced_accuracy": 0.5052649286108638,
+        "cv_log_loss": 0.6519487313367047
+      },
+      "temperature": 1.148733159562351
+    }
+  },
+  "validation_results": {
+    "multinomial_logreg": {
+      "n": 579,
+      "accuracy": 0.6683937823834197,
+      "balanced_accuracy": 0.5161011013236323,
+      "macro_f1": 0.4828932326662929,
+      "quadratic_weighted_kappa": 0.6636128802526324,
+      "macro_auroc_ovr": 0.8516134653885115,
+      "nll_log_loss": 0.7606107478191689,
+      "multiclass_brier_sum": 0.4203548415487273,
+      "ece_10bin": 0.05779198848934203
+    },
+    "ordinal_logit": {
+      "n": 579,
+      "accuracy": 0.7219343696027634,
+      "balanced_accuracy": 0.5041894792934434,
+      "macro_f1": 0.5123305756672896,
+      "quadratic_weighted_kappa": 0.7315226398756041,
+      "macro_auroc_ovr": 0.8679724257680151,
+      "nll_log_loss": 0.643786765252101,
+      "multiclass_brier_sum": 0.35717231203791383,
+      "ece_10bin": 0.015719086018179017
+    }
+  },
+  "final_test": {
+    "n": 586,
+    "accuracy": 0.7184300341296929,
+    "balanced_accuracy": 0.49132280368066616,
+    "macro_f1": 0.5083828956094224,
+    "quadratic_weighted_kappa": 0.6819575138168004,
+    "macro_auroc_ovr": 0.8516463586363653,
+    "nll_log_loss": 0.6837541337239642,
+    "multiclass_brier_sum": 0.3690985059475303,
+    "ece_10bin": 0.03298304988128052
+  },
+  "test_evaluated": true
+}

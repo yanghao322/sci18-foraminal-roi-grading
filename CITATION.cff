@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code or the derived outputs, cite this release and the accompanying manuscript when available."
+type: software
+title: "SCI18 foraminal ROI grading: reproducible ordinal logistic baseline"
+version: 1.0.0
+date-released: "2026-12-19"
+authors:
+  - family-names: Cheng
+    given-names: Shengqiang
+  - family-names: Liu
+    given-names: Tingting
+  - family-names: Chen
+    given-names: Hualun
+  - family-names: Yang
+    given-names: Hao
+keywords:
+  - lumbar foraminal stenosis
+  - magnetic resonance imaging
+  - ordinal classification
+  - calibration
+  - reproducibility
+license: MIT
